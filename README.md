@@ -1,2 +1,3 @@
 # memory-tuned-web
-Python container app
+
+Python container app, memory-tuned runtime settings.
